@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registration Form</title>
+    </head>
+    <body>
+        <fieldset>
+            <legend>Registration Form</legend>
+            <form action="/register" method="post" th:object="${registrationForm}">
+                <div class="data">
+                    <label for="firstName">First Name: </label>
+                    <input id="firstName" type="text" th:field="*{firstName}" placeholder="ex: Alex" required>
+                </div>
+                <div class="data">
+                    <label for="lastName">Last Name: </label>
+                    <input id="lastName" type="text" th:field="*{lastName}" required placeholder="ex: watson..">
+                </div>
+                <div class="data">
+                    <label for="email">Email: </label>
+                    <input id="email" type="email" th:field="*{email}" placeholder="ex: alex@domainName.com">
+                </div>
+                <div class="data">
+                    <label for="dob">Date of Birth: </label>
+                    <input id="dob" type="date" th:field="*{dob}" placeholder="ex: 1/1/1999" required>
+                </div>
+                <div class="data">
+                    <label for="country">Country: </label>
+                    <select id="country" th:field="*{country}" required>
+                        <option value="india">India</option>
+                        <option value="usa">USA</option>
+                        <option value="uk">UK</option>
+                        <option value="russia">Russia</option>
+                        <option value="astralia">Astralia</option>
+                        <option value="china">China</option>
+                    </select>
+                </div>
+                <div class="checkbox">
+                    <label for="agreeOrNot">Agree all conditions</label>
+                    <input type="checkbox">
+                </div>
+                <div class="sumitBtn">
+                    <button type="submit">Register</button>
+                </div>
+            </form>
+        </fieldset>
+    </body>
+</html>

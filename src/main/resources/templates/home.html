@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HOME</title>
+        <link th:href="@{}"
+    </head>
+    <aside>
+        <nav>
+            <ul>
+                <li><a href="@{#}">Home</a></li>
+                <li><a href="@{#}">About</a></li>
+                <li><a href="@{#}">Services</a></li>
+                <li><a href="@{#}">Contact</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <body>
+        <div class="container">
+            <h1>Wellcome to java academy!</h1>
+            <h2>to register please click <a th:href="@{/register}">Here</a></h2>
+        </div>
+    </body>
+</html>

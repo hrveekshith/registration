@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration status</title>
+</head>
+<body>
+    <div class="container">
+        <h2>First Name: <span th:text="${registrationForm.firstName}"></span> </h2>
+        <h2>Last Name: <span th:text="${registrationForm.lastName}"></span> </h2>
+        <h2>Date of Birth: <span th:text="${registrationForm.dob}"></span> </h2>
+        <h2>Country: <span th:text="${registrationForm.country}"></span> </h2>
+        <h2>Email: <span th:text="${registrationForm.email}"></span> </h2>
+    </div>
+</body>
+</html>
